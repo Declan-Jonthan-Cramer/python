@@ -14,18 +14,18 @@ fav_number = "one"
 
 #--------------------------------------------------------------------------------------------------
 #math
-num1 = 84765
-num2 = 37644
-num3 = 74769
-num4 = 47658
-num5 = 63744
-num6 = 43535
-num7 = 53445
-num8 = 76864
-num9 = 67676
-num10 = 53647
-num11 = 17274
-num12 = 32783
+num1 = 1
+num2 = 2
+num3 = 3
+num4 = 4
+num5 = 5
+num6 = 6
+num7 = 7
+num8 = 8
+num9 = 9
+num10 = 10
+num11 = 11
+num12 = 12
 result = num1 + num1
 result = num1 + num2
 result = num1 + num3
@@ -50,21 +50,139 @@ result = num2 + num9
 result = num2 + num10
 result = num2 + num11
 result = num2 + num12
-
-
+result = num3 + num1
+result = num3 + num2
+result = num3 + num3
+result = num3 + num4
+result = num3 + num5
+result = num3 + num6
+result = num3 + num7
+result = num3 + num8
+result = num3 + num9
+result = num3 + num10
+result = num3 + num11
+result = num3 + num12
+result = num4 + num1
+result = num4 + num2
+result = num4 + num3
+result = num4 + num4
+result = num4 + num5
+result = num4 + num6
+result = num4 + num7
+result = num4 + num8
+result = num4 + num9
+result = num4 + num10
+result = num4 + num11
+result = num4 + num12
+result = num5 + num1
+result = num5 + num2
+result = num5 + num3
+result = num5 + num4
+result = num5 + num5
+result = num5 + num6
+result = num5 + num7
+result = num5 + num8
+result = num5 + num9
+result = num5 + num10
+result = num5 + num11
+result = num5 + num12
+result = num6 + num1
+result = num6 + num2
+result = num6 + num3
+result = num6 + num4
+result = num6 + num5
+result = num6 + num6
+result = num6 + num7
+result = num6 + num8
+result = num6 + num9
+result = num6 + num10
+result = num6 + num11
+result = num6 + num12
+result = num7 + num1
+result = num7 + num2
+result = num7 + num3
+result = num7 + num4
+result = num7 + num5
+result = num7 + num6
+result = num7 + num7
+result = num7 + num8
+result = num7 + num9
+result = num7 + num10
+result = num7 + num11
+result = num7 + num12
+result = num8 + num1
+result = num8 + num2
+result = num8 + num3
+result = num8 + num4
+result = num8 + num5
+result = num8 + num6
+result = num8 + num7
+result = num8 + num8
+result = num8 + num9
+result = num8 + num10
+result = num8 + num11
+result = num8 + num12
+result = num9 + num1
+result = num9 + num2
+result = num9 + num3
+result = num9 + num4
+result = num9 + num5
+result = num9 + num6
+result = num9 + num7
+result = num9 + num8
+result = num9 + num9
+result = num9 + num10
+result = num9 + num11
+result = num9 + num12
+result = num10 + num1
+result = num10 + num2
+result = num10 + num3
+result = num10 + num4
+result = num10 + num5
+result = num10 + num6
+result = num10 + num7
+result = num10 + num8
+result = num10 + num9
+result = num10 + num10
+result = num10 + num11
+result = num10 + num12
+result = num11 + num1
+result = num11 + num2
+result = num11 + num3
+result = num11 + num4
+result = num11 + num5
+result = num11 + num6
+result = num11 + num7
+result = num11 + num8
+result = num11 + num9
+result = num11 + num10
+result = num11 + num11
+result = num11 + num12
+result = num12 + num1
+result = num12 + num2
+result = num12 + num3
+result = num12 + num4
+result = num12 + num5
+result = num12 + num6
+result = num12 + num7
+result = num12 + num8
+result = num12 + num9
+result = num12 + num10
+result = num12 + num11
+result = num12 + num12
 #---------------------------------------------------------------------------------
 import random
 
-num = random.randint (1, 1-1000)
+num = random.randint (1, 1-1)
 flag = True
 guess = 0
 
-print('Guess my number 1-1000: ', end = '')
+print('Guess my number 1-1: ', end = '')
 
 while flag == True:
     guess = input()
     if not guess.isdigit():
-        print('Invalid! Enter only digits 1-1000')
+        print('Invalid! Enter only digits 1-1')
         break
     elif int(guess) < num :
         print('Too low, try again : ' , end = '')
@@ -75,4 +193,4 @@ while flag == True:
         flag = False
         
         
-#Must Run Code To Try Out Game!
+#----------------------------------------------------------------------------------
