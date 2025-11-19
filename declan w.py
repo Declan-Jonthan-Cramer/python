@@ -170,27 +170,47 @@ result = num12 + num9
 result = num12 + num10
 result = num12 + num11
 result = num12 + num12
-#---------------------------------------------------------------------------------
+
+#----------------------------------------------------------------------------------------------------------------------------------
+
 import random
 
-num = random.randint (1, 1-1)
-flag = True
-guess = 0
+# Card values and suits
+suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
+values = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K', 'A']
+value_dict = {str(i): i for i in range(2, 11)}
+value_dict.update({'J': 11, 'Q': 12, 'K': 13, 'A': 14})
 
-print('Guess my number 1-1: ', end = '')
+# Create and shuffle deck
+deck = [{'value': val, 'suit': suit} for suit in suits for val in values]
+random.shuffle(deck)
 
-while flag == True:
-    guess = input()
-    if not guess.isdigit():
-        print('Invalid! Enter only digits 1-1')
-        break
-    elif int(guess) < num :
-        print('Too low, try again : ' , end = '')
-    elif int(guess) > num :
-        print('Too high, try again : ' , end = '')
+# Split deck
+player1 = deck[:26]
+player2 = deck[26:]
+
+round_count = 0
+while player1 and player2:
+    round_count += 1
+    card1 = player1.pop(0)
+    card2 = player2.pop(0)
+
+    print(f"Round {round_count}:")
+    print(f"  Player 1 plays {card1['value']} of {card1['suit']}")
+    print(f"  Player 2 plays {card2['value']} of {card2['suit']}")
+
+    if value_dict[card1['value']] > value_dict[card2['value']]:
+        print("  Player 1 wins the round!\n")
+        player1.extend([card1, card2])
+    elif value_dict[card1['value']] < value_dict[card2['value']]:
+        print("  Player 2 wins the round!\n")
+        player2.extend([card1, card2])
     else:
-        print('Correct... My number is ' + guess)
-        flag = False
-        
-        
-#----------------------------------------------------------------------------------
+        print("  It's a tie! Each player keeps their card.\n")
+        player1.append(card1)
+        player2.append(card2)
+
+if len(player1) > 0:
+    print("Player 1 wins the game!")
+else:
+    print("Player 2 wins the game!")
